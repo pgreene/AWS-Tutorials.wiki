@@ -1,4 +1,4 @@
-## S3 Cyberduck Config
+
 * Install Cyberduck OSX FTP client
 * Create a cyberduck profile file entitled, S3 (HTTPS).cyberduckprofile and save it anywhere you like with these contents:
 ```xml
