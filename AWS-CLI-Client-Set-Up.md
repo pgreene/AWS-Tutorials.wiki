@@ -1,0 +1,35 @@
+## OS X Mavericks
+**Pre-requisites**
+* Ensure xcode, ports or homebrew are installed 
+* Ensure python is installed
+* Ensure java is installed: http://support.apple.com/kb/dl1572
+
+## AWS CLI (new way)
+Amazon has created an all in one cli tool which is much more simple than before.
+http://aws.amazon.com/cli/
+```bash
+sudo easy_install pip
+sudo pip install awscli
+```
+Ensure you have an ~/.awssecret file with your aws access key id and password in it;
+```bash
+AWSAccessKeyId=BLAHBLAHBLAH
+AWSSecretKey=BLIPPITYBLAHBLAHBLOPBOOPITYBLOP
+```
+Ensure you have a ~/.profile file with your environment variables set correctly (you can safely ignore mac ports related input since that is done automatically when you install mac ports):
+```bash
+# MacPorts Installer addition on 2013-01-02_at_16:06:38: adding an appropriate PATH variable for use with MacPorts.
+
+export PATH=/opt/local/bin:/opt/local/sbin:$PATH
+export JAVA_HOME=/Library/Java/Home
+
+# AWS CLI TOOLS
+
+# home
+export AWS_CREDENTIAL_FILE=/Users/pgreene/.awssecret
+export AWS_DEFAULT_REGION=us-east-1
+
+# MacPorts Installer addition on 2013-10-28_at_12:11:23: adding an appropriate PATH variable for use with MacPorts.
+export PATH=/opt/local/bin:/opt/local/sbin:$PATH
+# Finished adapting your PATH environment variable for use with MacPorts.
+```
