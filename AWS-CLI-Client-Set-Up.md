@@ -4,7 +4,7 @@
 * Ensure python is installed
 * Ensure java is installed: http://support.apple.com/kb/dl1572
 
-## AWS CLI (new way)
+## AWS CLI
 Amazon has created an all in one cli tool which is much more simple than before.
 http://aws.amazon.com/cli/
 ```bash
