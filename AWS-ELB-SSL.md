@@ -29,3 +29,18 @@ openssl x509 -inform PEM -in sub.domain.com.pem # copy into public cert text fie
 openssl x509 -inform PEM -in gd_bundle-g2-g1.crt # copy into chain cert text field of ELB
 ```
 Or you can upload via CLI to IAM
+
+# AWS ELB SSL SELF SIGNED CERT
+sudo -i 
+cd /etc/ssl/
+openssl req -new > new.ssl.csr
+openssl rsa -in privkey.pem -out new.cert.key
+openssl x509 -in new.ssl.csr -out new.cert.cert -req -signkey new.cert.key -days 3650
+cp new.cert.cert server.crt
+cp new.cert.key server.key
+
+cat new.ssl.csr > server.pem
+cat server.crt >> server.pem
+openssl rsa -in new.cert.key -text # copy into private key text field of ELB
+openssl x509 -inform PEM -in server.pem # copy into public cert text field of ELB
+openssl x509 -inform PEM -in server.crt # copy into chain cert text field of ELB
