@@ -1,4 +1,4 @@
-## OS X Mavericks
+## OS X
 **Pre-requisites**
 * Ensure xcode, ports or homebrew are installed 
 * Ensure python is installed
@@ -33,3 +33,19 @@ export AWS_DEFAULT_REGION=us-east-1
 export PATH=/opt/local/bin:/opt/local/sbin:$PATH
 # Finished adapting your PATH environment variable for use with MacPorts.
 ```
+AWS Recommended Credential Storage
+```bash
+aws configure
+AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
+AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+Default region name [None]: us-west-2
+Default output format [None]: json
+```
+
+To use via command line:
+```bash
+export AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+export AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+export AWS_DEFAULT_REGION=us-west-2
+```
+Or store the above export lines in ```~/.profile```
