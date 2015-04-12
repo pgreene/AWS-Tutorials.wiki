@@ -10,7 +10,7 @@
 			}],
         "Subnets" : { "Ref" : "Subnets" },
         "Listeners" : [ 
-        	{ "LoadBalancerPort" : "80", "InstancePort" : "80", "Protocol" : "HTTP", "PolicyNames" : ["CookieBasedPolicy"] },  
+        	{ "LoadBalancerPort" : "80", "InstancePort" : "80", "Protocol" : "HTTP", "PolicyNames" : ["CookieBasedPolicy"] }  
         	],
         "HealthCheck" : { "Target" : "HTTP:80/iisstart.htm", "HealthyThreshold" : "2", "UnhealthyThreshold" : "3", "Interval" : "30", "Timeout" : "20" }
       }
