@@ -36,6 +36,7 @@ mkdir d:\methoddata\signup
 mkdir d:\iislogs
 ```
 1. Join machine to the domain, METHOD.local with platformuseryyz
+1. Use Server Manager and install IIS (Web Server), along with .NET Framework 3.5 and 4.5 (with HTTP Activation Features) & for Role Services; HTTP Redirection and WebDAV Publishing, URL Authorization, Windows Authentication, IIS Management Scripts and Tools
 
 ## References
 * http://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/Creating_EBSbacked_WinAMI.html
