@@ -11,11 +11,12 @@ At this point you can go to your ec2 dashboard and retrieve the newly-generated 
 
 ## Steps
 <ol>
-<li>Launch new instance</li>
-<li>Choose Microsoft Windows Server 2012 Base AMI</li>
-<li>Choose Instance Type, ensuring it's an EBS backed volume</li>
+<li>Log into your AWS management console</li>
+<li>Launch new instance ![Launch](AWS-launch-01.png) </li>
+<li>Choose Microsoft Windows Server 2012 Base AMI ![AMI](AWS-Base-02.png) </li>
+<li>Choose Instance Type, ensuring it's an EBS backed volume AWS-EBSBacked-03.png </li>
 <li>Select the subnet you wish your new custom AMI to be in</li>
-<li>Click NEXT Add Storage and add another EBS SSD volume with 80 Gigs. Ensure Delete on Termination is not selected</li>
+<li>Click NEXT Add Storage and add another EBS SSD volume with 80 Gigs. Ensure Delete on Termination is not selected. ![Storage](AWS-AddStorage-04.png) </li>
 <li>Tag instance with the name you prefer, in this case: web-dev</li>
 <li>Next configure Security Group (or add an existing one) with ports: 80,443,8172,7443 & 3389 open</li>
 <li>Review & Launch choosing existing key pair; m-dev</li>
