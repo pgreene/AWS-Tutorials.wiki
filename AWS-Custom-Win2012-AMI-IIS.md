@@ -9,7 +9,7 @@ At this point you can go to your ec2 dashboard and retrieve the newly-generated 
 <li> Start with an EBS Windows Backed AMI </li>
 </ol>
 
-## Steps
+## Initial Launch Steps
 
 1. Log into your AWS management console
 1. Launch new instance ![Launch](AWS-launch-01.png)
@@ -21,6 +21,21 @@ At this point you can go to your ec2 dashboard and retrieve the newly-generated 
 1. Next configure Security Group (or add an existing one) with ports: 80,443,8172,7443 & 3389 open
 1. Review & Launch choosing existing key pair; m-dev
 
+## Config
+
+1. RDP into the new AMI, and install windows updates
+1. Create directories needed for IIS sites and apps via cmd.exe
+```bash
+mkdir d:\methoddata\
+mkdir d:\methoddata\api
+mkdir d:\methoddata\apps
+mkdir d:\methoddata\authservice
+mkdir d:\methoddata\methodintegration
+mkdir d:\methoddata\signin
+mkdir d:\methoddata\signup
+mkdir d:\iislogs
+```
+1. Join machine to the domain, METHOD.local with platformuseryyz
 
 ## References
 * http://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/Creating_EBSbacked_WinAMI.html
