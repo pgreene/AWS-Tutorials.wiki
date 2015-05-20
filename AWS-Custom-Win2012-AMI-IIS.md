@@ -18,7 +18,7 @@ At this point you can go to your ec2 dashboard and retrieve the newly-generated 
 1. Select the subnet you wish your new custom AMI to be in.
 1. Click NEXT Add Storage and add another EBS SSD volume with 80 Gigs. Ensure Delete on Termination is not selected. ![Storage](AWS-AddStorage-04.png)
 1. Tag instance with the name you prefer, in this case: web-dev
-1. Next configure Security Group (or add an existing one) with ports: 80,443,8172,7443 & 3389 open
+1. Next configure Security Group (or add an existing one) with ports: 80,443,8172,7443 & 3389 open & ensure the default VPC Security Group is added
 1. Review & Launch choosing existing key pair; m-dev
 
 ## Config
