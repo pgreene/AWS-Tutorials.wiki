@@ -36,7 +36,29 @@ mkdir d:\methoddata\signup
 mkdir d:\iislogs
 ```
 * Join machine to the domain, METHOD.local with platformuseryyz
-* Use Server Manager and install IIS (Web Server), along with .NET Framework 3.5 and 4.5 (with HTTP Activation Features) & for Role Services; HTTP Redirection and WebDAV Publishing, URL Authorization, Windows Authentication, IIS Management Scripts and Tools
+* Use Server Manager and install IIS (Web Server), along with .NET Framework 3.5 and 4.5 (with HTTP Activation Features) & for Role Services; HTTP Redirection and WebDAV Publishing, URL Authorization, Windows Authentication, IIS Management Scripts and Tools.
+
+## IIS Config
+* Open up the IIS Manager, and initially you'll be asked if you want to get started with MS Web Platform, click yes. You'll have to enable file downloads in IE Internet Options under the Security Tab.
+* Install Web Deploy 3.5
+
+### Create Self Signed Cert
+* In IIS Manager, click on the Server Certificates Feature
+* In the Actions pane, click Create Self-Signed Certificate
+* On the Create Self-Signed Certificate page, type a friendly name for the certificate in the Specify a friendly name; ```*.methodcrm.com``` for the certificate box and select Web Hosting for the certificate store, and then click OK
+
+
+### Create Sites
+* In IIS Manager, go to the Default Site Bindings and delete all of them excluding the port 80 binding, and change that to port 8080
+* Now create the sites needed;
+    * (1st) site name will be the domain name of the sales site, in this case we're using methodcrm.com which will point to ```d:\methoddata\methodintegration\``` using ```method\platformuseryyz``` domain user to connect. An application pool will be created with the new site, leave it as it is with the same name.
+    * (for Win2008 Server you would have to do this to edit your binding accordingly: open the cmd.exe prompt and update the binding; ```%windir%\system32\inetsrv\appcmd set site /site.name:"methodcrm.com" /+bindings.[protocol='https',bindingInformation='*:443:methodcrm.com']``` however with win2012 you can just use the UI in IIS Manager
+    * (2nd) site name will be; ```services``` and the physical path: ```d:\methoddata\methodintegration\``` & Site Bindings will be: ```http services.methodcrm.com 80``` and ```https services.methodcrm.com 7443```
+using the self signed cert created in above steps
+    * (2nd) site will have 2 apps created under it: **(A)** ```authservice``` using physical path; ```d:\methoddata\authservice``` , connecting as ```method\platformuseryyz``` and **(B)** ```mapi``` using physical path; ```d:\methoddata\api``` , connecting as ```method\platformuseryyz```
+    * (3rd) site name will be; ```signin``` and the physical path: ```d:\methoddata\signin\``` & Site Bindings will be: ```https signin.methodcrm.com 443```
+    * (4th) site name will be; ```signup``` and the physical path: ```d:\methoddata\signup\``` & Site Bindings will be: ```https signup.methodcrm.com 443```
+
 
 ## References
 * http://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/Creating_EBSbacked_WinAMI.html
