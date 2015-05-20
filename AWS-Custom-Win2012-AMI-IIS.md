@@ -23,8 +23,8 @@ At this point you can go to your ec2 dashboard and retrieve the newly-generated 
 
 ## Config
 
-1. RDP into the new AMI, and install windows updates
-1. Create directories needed for IIS sites and apps via cmd.exe
+* RDP into the new AMI, and install windows updates
+* Create directories needed for IIS sites and apps via cmd.exe
 ```bash
 mkdir d:\methoddata\
 mkdir d:\methoddata\api
@@ -35,8 +35,8 @@ mkdir d:\methoddata\signin
 mkdir d:\methoddata\signup
 mkdir d:\iislogs
 ```
-1. Join machine to the domain, METHOD.local with platformuseryyz
-1. Use Server Manager and install IIS (Web Server), along with .NET Framework 3.5 and 4.5 (with HTTP Activation Features) & for Role Services; HTTP Redirection and WebDAV Publishing, URL Authorization, Windows Authentication, IIS Management Scripts and Tools
+* Join machine to the domain, METHOD.local with platformuseryyz
+* Use Server Manager and install IIS (Web Server), along with .NET Framework 3.5 and 4.5 (with HTTP Activation Features) & for Role Services; HTTP Redirection and WebDAV Publishing, URL Authorization, Windows Authentication, IIS Management Scripts and Tools
 
 ## References
 * http://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/Creating_EBSbacked_WinAMI.html
