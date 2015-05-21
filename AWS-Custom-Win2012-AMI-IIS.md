@@ -72,5 +72,8 @@ Logs rapidly growing and expanding can take a server down. Scheduling role over 
     * Directory; ```d:\iislogs\<respective folder>
     * Log File Role Over; ```Max File Size (in bytes): 268435456``` (which is 256 MB)
     * Use local time for file naming and rollover ```(yes)```
+
+![Logging](AWS-Logs.png)
+
 ## References
 * http://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/Creating_EBSbacked_WinAMI.html
