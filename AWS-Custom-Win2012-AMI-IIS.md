@@ -24,6 +24,7 @@ At this point you can go to your ec2 dashboard and retrieve the newly-generated 
 ## Config
 
 * RDP into the new AMI, and install windows updates
+* Run ```c:\Windows\Microsoft.NET\Framework\v4.0.30319\aspnet_regiis.exe -ir``` via cmd.exe
 * Create directories needed for IIS sites and apps via cmd.exe
 ```bash
 mkdir d:\methoddata\
