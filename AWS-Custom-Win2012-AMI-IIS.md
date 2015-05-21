@@ -35,6 +35,12 @@ mkdir d:\methoddata\methodintegration
 mkdir d:\methoddata\signin
 mkdir d:\methoddata\signup
 mkdir d:\iislogs
+mkdir d:\iislogs\api
+mkdir d:\iislogs\apps
+mkdir d:\iislogs\authservice
+mkdir d:\iislogs\methodintegration
+mkdir d:\iislogs\signin
+mkdir d:\iislogs\signup
 ```
 * Join machine to the domain, METHOD.local with platformuseryyz
 * Use Server Manager and install IIS (Web Server), along with .NET Framework 3.5 and 4.5 (with HTTP Activation Features) & for Role Services; HTTP Redirection and WebDAV Publishing, URL Authorization, Windows Authentication, IIS Management Scripts and Tools.
