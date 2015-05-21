@@ -66,6 +66,11 @@ using the self signed cert created in above steps
     * (3rd) site name will be; ```signin``` and the physical path: ```d:\methoddata\signin\``` & Site Bindings will be: ```https signin.methodcrm.com 443```
     * (4th) site name will be; ```signup``` and the physical path: ```d:\methoddata\signup\``` & Site Bindings will be: ```https signup.methodcrm.com 443```
 
-
+### IIS Log Config
+Logs rapidly growing and expanding can take a server down. Scheduling role over via max file sizes is a great way to help mitigate this.
+* for each site in IIS, configure the logs accordingly;
+    * Directory; ```d:\iislogs\<respective folder>
+    * Log File Role Over; ```Max File Size (in bytes): 268435456``` (which is 256 MB)
+    * Use local time for file naming and rollover ```(yes)```
 ## References
 * http://docs.aws.amazon.com/AWSEC2/latest/WindowsGuide/Creating_EBSbacked_WinAMI.html
