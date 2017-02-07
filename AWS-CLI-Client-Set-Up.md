@@ -11,7 +11,7 @@ http://aws.amazon.com/cli/
 sudo easy_install pip
 sudo pip install awscli
 ```
-Ensure you have an ~/.awssecret file with your aws access key id and password in it;
+Ensure you have an ~/.awssecret file with your aws access key id and password in it (Obviously don't share your keys on public sites such as this!);
 ```bash
 AWSAccessKeyId=BLAHBLAHBLAH
 AWSSecretKey=BLIPPITYBLAHBLAHBLOPBOOPITYBLOP
