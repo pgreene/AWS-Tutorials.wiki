@@ -1,3 +1,3 @@
 Welcome to the AWS-Tutorials wiki!<br/>
-Look to your right under the Pages heading for the Tutorials. -->
+Look to your right under the Pages heading for the Tutorials. --><br/>
 I believe it's very important to document as new custom solutions are developed for easy reference. You can choose to hoard information at work and be the Go-To Guy all the time or you can educate your colleagues so everyone learns together when necessary... Yes this possibly makes you / your job more replaceable. So what? You are always replaceable so it's easier to just do a good job at all times.
