@@ -11,6 +11,10 @@ http://aws.amazon.com/cli/
 sudo easy_install pip
 sudo pip install awscli
 ```
+The above pip install awscli cmd can be replaced with:
+```bash
+pip install --upgrade --user awscli
+```
 Ensure you have an ~/.awssecret file with your aws access key id and password in it (Obviously don't share your keys on public sites such as this!);
 ```bash
 AWSAccessKeyId=BLAHBLAHBLAH
