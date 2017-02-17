@@ -6,7 +6,9 @@
 
 ## AWS CLI
 Amazon has created an all in one cli tool which is much more simple than before.
+Always reference: http://docs.aws.amazon.com/cli/latest/userguide/installing.html for updated installation instructions.
 http://aws.amazon.com/cli/
+
 ```bash
 sudo easy_install pip
 sudo pip install awscli
