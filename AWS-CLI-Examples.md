@@ -12,7 +12,7 @@ Explained:
 
 List all record sets (subdomains) from 1 hosted zone 
 
-    aws route53 list-resource-record-sets --hosted-zone-id Z3CO04AJIDH3FR | grep Name | grep -v DNS | sed 's/"//g' | awk '{ $1=""; print }' | sed 's/.com.,/.com/g' | sed 's/.com./.com/g'
+    aws route53 list-resource-record-sets --hosted-zone-id BLAHBLAHXYZ | grep Name | grep -v DNS | sed 's/"//g' | awk '{ $1=""; print }' | sed 's/.com.,/.com/g' | sed 's/.com./.com/g'
 
 Explained: 
 * `grep Name` filters just the subdomain names and the actual AWS DNS Names
