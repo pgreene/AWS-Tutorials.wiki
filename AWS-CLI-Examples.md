@@ -24,3 +24,4 @@ Explained:
 * `sed 's/.com.,/.com/g'` takes away the last period and commas in the URLs
 * `sed 's/.com./.com/g'` takes away the last period in the URLs
 
+You can export your DNS entries into a text file if you like by adding; ` > domainlist.txt` or ` > subdomainlist.txt`
