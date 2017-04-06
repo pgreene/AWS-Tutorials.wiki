@@ -4,6 +4,8 @@ List all your hosted zones (domains) from Route 53.. but just the actual URLs an
 
     aws route53 list-hosted-zones-by-name | grep -i Name | awk '{ $1=""; print }' | sed 's/"//g' |  sed 's/.com./.com/g'
 
+    aws route53 list-hosted-zones-by-name | grep -i Name | awk '{ $1=""; print }' | sed 's/"//g' | sed 's/.com./.com/g' | sed 's/.org./.org/g' | sed 's/.ca./.ca/g' | sed 's/.net./.net/g' | sed 's/.uk./.uk/g' #Clean urls with .com, .ca, .net, .uk
+
 Explained: 
 * `grep -i Name` filters just the hosted zone names
 * `awk '{ $1=""; print }'` Takes away the indentation from the outputted list
