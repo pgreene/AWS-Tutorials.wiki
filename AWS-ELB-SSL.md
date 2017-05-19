@@ -3,6 +3,7 @@ How to generate and add proper cert in AWS ELB from godaddy
 ## High Level
 *IMPORTANT - KEYS and CERTS have to be in proper RSA format for AWS ELB*
 
+1. Generate CSR code
 1. combine self signed cert with go daddy's cert (the numbered one) into one PEM file on the server
 1. in the ELB, add RSA private key we generated, after converting it to RSA format for AWS ELB
 1. in the ELB, add the combined self signed cert with go daddy's cert (the numbered one) in proper format
